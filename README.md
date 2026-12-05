@@ -1,11 +1,9 @@
 # Personalized Early-Risk Detector for Chronic Diseases
 
 > **Udbhav'26** (Coding Club, IIT Guwahati, hosted on Ovuge) - Healthcare track. Submissions close Dec 6, 2026, 11:59 PM IST (repo + brief + demo video).
-> This repo starts as README + datasets; the build happens here. Framing and dataset links come from the private workspace [Arinya8/udbhav-2026](https://github.com/Arinya8/udbhav-2026) (`healthcare/ps3-chronic-disease-risk-detector`), collected Dec 4.
 
 
 **Track:** Healthcare  
-**Official PDF:** [docs/Problem Statements for Udbhav-2026 hackathon.pdf](https://github.com/Arinya8/udbhav-2026/blob/main/docs/Problem%20Statements%20for%20Udbhav-2026%20hackathon.pdf)  
 
 ## Brief (official PDF)
 
@@ -50,4 +48,5 @@ Chronic risk
 - SHAP-style per-factor bars
 - Auto-fetch heat/air quality from city name (NASA POWER/OpenAQ)
 - Printable prevention plan (PDF) and a trend over repeated check-ins
+
 
